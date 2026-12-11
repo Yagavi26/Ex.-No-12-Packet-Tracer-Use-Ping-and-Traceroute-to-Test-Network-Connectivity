@@ -16,6 +16,8 @@ ________________________________________<br>
 • Copper straight-through and serial DCE/DTE cables<br>
 ________________________________________<br>
 # Network Topology Diagram
+<img width="1668" height="702" alt="image" src="https://github.com/user-attachments/assets/56bc2a0b-eb87-4f51-8369-b8cfa0faf47f" />
+
 (Insert your Packet Tracer screenshot showing R1 ↔ R2 ↔ R3 with PCs PC1–PC4 connected.)<br>
 ________________________________________<br>
 Addressing Table<br>
@@ -118,6 +120,20 @@ show ip interface brief	Verify IPv4 interface status<br>
 show ipv6 interface brief	Verify IPv6 interface status<br>
 ________________________________________
 # Output (Attach Screenshots)
+
+<img width="931" height="887" alt="image" src="https://github.com/user-attachments/assets/863e753e-3bbc-4cf1-88b8-2515b86f9027" />
+<img width="937" height="898" alt="image" src="https://github.com/user-attachments/assets/1da94742-dbf2-4569-9b2a-3a7e61ae0493" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/322ba54c-597a-404b-81ad-ed449c9e58df" />
+<img width="937" height="898" alt="image" src="https://github.com/user-attachments/assets/14a83214-069e-46d7-922d-52c88c7e2b89" />
+<img width="903" height="907" alt="image" src="https://github.com/user-attachments/assets/57846fef-0306-4321-a4f9-bd187259b393" />
+<img width="1919" height="1199" alt="image" src="https://github.com/user-attachments/assets/87651462-73db-4e97-961c-be9fc5981292" />
+
+
+
+
+
+
+
 • Command outputs (ipconfig, ipv6config, ping, tracert) for PCs.<br>
 • Router interface and routing tables.<br>
 • Successful ping results after fixes.<br>
